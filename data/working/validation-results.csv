@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (original T08),1,1,PASS,Python reference-model check; normal input
+T02,Missing input (synthetic; input_b blank),rejected,rejected,PASS,Python input validation rejects missing input_b
+T03,Constraint violation (synthetic; input_a=2),rejected,rejected,PASS,Python input validation rejects non-binary input_a
